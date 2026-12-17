@@ -15,11 +15,19 @@
   "main": "app.js",
   "scripts": {
     "start": "cross-env PORT=8080 node app.js",
-    "start-dev": "cross-env PORT=9090 nodemon app.js"
+    "start-dev": "cross-env PORT=9090 nodemon app.js",
+    "create-database": "node db/createDatabase.js --create-database"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
     "dotenv": "^18.0.9",
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.4",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "nodemailer": "^10.6.3",
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
     "cross-env": "^10.1.0"
